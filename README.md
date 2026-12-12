@@ -30,4 +30,4 @@ Also: C · Go · Java · Python · Clojure · Prolog · Assembly
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/florian-lucchini-b110192b9/)
+[LinkedIn](https://www.linkedin.com/in/florianlucchini/)
